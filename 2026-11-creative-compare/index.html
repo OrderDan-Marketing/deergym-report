@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>麋鹿健身 表單廣告名單成本</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&family=Oswald:wght@500;600&display=swap">
+<style>
+:root{
+  --ink:#0D0D0D;
+  --ink-2:#3F4F4E;
+  --ink-3:#6B7C7B;
+  --line:#D6E6E4;
+  --panel:#EEF7F6;
+  --paper:#FFFFFF;
+  --teal:#81D8D0;
+  --teal-btn:#0ABAB5;
+  --teal-deep:#078282;
+  --orange:#FFA500;
+  --thead:#D5F0ED;
+  --display:"LXGW WenKai TC","Noto Sans TC",sans-serif;
+  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --num:"Oswald","Noto Sans TC",sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7;overflow-x:hidden}
+.wrap{max-width:1040px;margin:0 auto}
+section{padding:56px clamp(16px,4vw,48px)}
+.light{background:var(--paper)}
+.tint{background:var(--panel)}
+.dark{background:var(--teal-deep);color:#fff}
+h1,h2{font-family:var(--display);font-weight:700;text-wrap:balance;line-height:1.25;margin:0}
+h1{font-size:clamp(32px,5.2vw,56px)}
+h2{font-size:clamp(24px,3.4vw,36px);margin-bottom:24px}
+p{margin:0 0 14px}
+.eyebrow{font-family:var(--num);font-weight:600;font-size:13px;letter-spacing:.16em;color:var(--teal-deep);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--teal);flex:none}
+.hero{padding-top:72px;padding-bottom:48px}
+.lede{font-size:18px;color:var(--ink-2);max-width:40em;margin-top:22px}
+.txt{max-width:40em;color:var(--ink-2)}
+.dark .txt{color:#fff}
+.tag{display:inline-block;font-size:14px;font-weight:700;background:#fff;color:var(--teal-deep);padding:2px 12px;margin-bottom:12px}
+.cells{display:grid;gap:1px;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.35)}
+.cell{padding:20px 18px;background:var(--teal-deep)}
+.cell .lab{font-size:14px;letter-spacing:.06em;color:#C3FFFF}
+.cell .val{font-family:var(--num);font-weight:600;font-size:clamp(34px,4.4vw,48px);line-height:1.15;margin-top:4px;font-variant-numeric:tabular-nums}
+.cell .val.hot{color:var(--orange)}
+.cell .sub{font-size:16px;color:#fff;margin-top:2px}
+.tblwrap{overflow-x:auto;margin:20px 0 0;border:1px solid var(--line);background:#fff;max-width:100%}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th{background:var(--thead);color:var(--ink);font-weight:700;font-size:14px;text-align:center;border-bottom:2px solid var(--teal)}
+tbody th{font-weight:500;text-align:left}
+td{text-align:right;font-family:var(--num);font-variant-numeric:tabular-nums;font-size:16px}
+td.name{text-align:left;font-family:var(--body);font-size:15px;white-space:normal}
+td.type{text-align:center;font-family:var(--body);font-size:15px}
+th:first-child{position:sticky;left:0;z-index:1;border-right:1px solid var(--line)}
+tbody th:first-child{background:#fff}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tr.vid th,tr.vid td{background:#D5F0ED;color:var(--teal-deep);font-weight:700}
+tr.vid th:first-child{background:#D5F0ED}
+.t8 tbody th{text-align:center}
+.per{display:none}
+td.name .tag{display:none}
+.legend-note{font-size:14px;color:var(--ink-3);margin:10px 0 0}
+.legend-note.m{display:none}
+footer{padding:32px clamp(16px,4vw,48px);font-size:14px;color:var(--ink-3);background:#fff}
+footer .wrap{border-top:1px solid var(--line);padding-top:20px}
+footer ul{margin:0 0 14px;padding-left:1.2em}
+footer li{margin-bottom:4px}
+.tabs{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;padding:0 clamp(16px,4vw,48px)}
+.tabs button{appearance:none;background:#fff;border:0;border-bottom:3px solid transparent;min-height:48px;padding:0 20px;margin-bottom:-1px;font-family:var(--body);font-size:16px;font-weight:500;color:var(--ink-3);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--teal-deep);border-bottom-color:var(--teal-deep);font-weight:700}
+@media (max-width:640px){
+  .tabs button{flex:1;padding:0 8px}
+  body{font-size:16px}
+  section{padding-top:44px;padding-bottom:44px}
+  .hero{padding-top:52px}
+  .lede{font-size:16px}
+  .cells{grid-template-columns:1fr}
+  .cell{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px;padding:14px 16px}
+  .cell .lab{grid-column:1;grid-row:1}
+  .cell .sub{grid-column:1;grid-row:2;margin-top:0;font-size:15px}
+  .cell .val{grid-column:2;grid-row:1 / span 2;margin-top:0;font-size:34px}
+  table{width:100%;min-width:0;table-layout:fixed}
+  th,td{padding:8px 3px}
+  td{font-size:14px;white-space:nowrap}
+  thead th{font-size:12px;white-space:nowrap}
+  tbody th{font-size:14px}
+  th:first-child{position:static;border-right:0}
+  .per{display:block;font-size:12px;font-weight:400;color:var(--ink-3);line-height:1.4;font-family:var(--num)}
+  tr.vid .per{color:var(--ink-3)}
+  #tbl-traffic th:nth-child(7),#tbl-traffic td:nth-child(7),#tbl-traffic-5d th:nth-child(7),#tbl-traffic-5d td:nth-child(7){display:none}
+  #tbl-store th:nth-child(n+6),#tbl-store td:nth-child(n+6),#tbl-form th:nth-child(n+6),#tbl-form td:nth-child(n+6),#tbl-store-5d th:nth-child(n+6),#tbl-store-5d td:nth-child(n+6),#tbl-form-5d th:nth-child(n+6),#tbl-form-5d td:nth-child(n+6){display:none}
+  .legend-note.m{display:block}
+  #tbl-store thead th,#tbl-form thead th,#tbl-rank thead th,#tbl-store-5d thead th,#tbl-form-5d thead th,#tbl-rank-5d thead th{white-space:normal;line-height:1.3}
+  #tbl-store thead th:first-child,#tbl-form thead th:first-child,#tbl-traffic thead th:first-child,#tbl-store-5d thead th:first-child,#tbl-form-5d thead th:first-child,#tbl-traffic-5d thead th:first-child{width:30%}
+  #tbl-store tbody th,#tbl-form tbody th,#tbl-traffic tbody th,#tbl-store-5d tbody th,#tbl-form-5d tbody th,#tbl-traffic-5d tbody th{white-space:normal;word-break:break-all;padding-left:6px}
+  #tbl-rank th:nth-child(n+7),#tbl-rank td:nth-child(n+7),#tbl-rank-5d th:nth-child(n+7),#tbl-rank-5d td:nth-child(n+7){display:none}
+  #tbl-rank thead th:nth-child(1),#tbl-rank-5d thead th:nth-child(1){width:28px}
+  #tbl-rank thead th:nth-child(2),#tbl-rank-5d thead th:nth-child(2){width:33%}
+  #tbl-rank th,#tbl-rank td,#tbl-rank-5d th,#tbl-rank-5d td{padding-left:2px;padding-right:2px}
+  #tbl-rank tbody th,#tbl-rank-5d tbody th{text-align:center}
+  td.name{font-size:14px;white-space:normal;word-break:break-all;line-height:1.4}
+  td.name .tag{display:inline-block;font-size:11px;font-weight:700;line-height:1.4;background:var(--teal-deep);color:#fff;padding:0 5px;margin:0 0 0 4px;vertical-align:1px;word-break:keep-all}
+}
+@media (min-width:641px) and (max-width:1000px){
+  #tbl-form .per,#tbl-form-5d .per{display:block;font-size:12px;font-weight:400;color:var(--ink-3);font-family:var(--num)}
+  #tbl-form th,#tbl-form td,#tbl-rank th,#tbl-rank td,#tbl-form-5d th,#tbl-form-5d td,#tbl-rank-5d th,#tbl-rank-5d td{padding-left:6px;padding-right:6px}
+}
+</style>
+</head>
+<body>
+
+<div class="tabs" role="tablist" aria-label="報告分頁">
+  <button type="button" role="tab" id="tab-15d" aria-controls="panel-15d" aria-selected="true">過去 15 天</button>
+  <button type="button" role="tab" id="tab-5d" aria-controls="panel-5d" aria-selected="false">12/11–12/15</button>
+</div>
+
+<div id="panel-15d" role="tabpanel" aria-labelledby="tab-15d">
+
+<section class="light hero">
+<div class="wrap">
+  <div class="eyebrow">DEER GYM · META 廣告成效</div>
+  <h1>表單廣告名單成本:過去 15 天</h1>
+  <p class="lede">資料期間 2026/12/1–12/15。這段期間投放的都是影片廣告,共六支,沒有圖片廣告。數字為巨蛋店、和平店、五甲店三店合計,資料來源為 Meta 廣告後台。</p>
+</div>
+</section>
+
+<section class="dark">
+<div class="wrap">
+  <h2>24 筆名單,每筆 1,069 元</h2>
+  <span class="tag">大數字為三店合計</span>
+  <div class="cells">
+    <div class="cell"><div class="lab">每筆名單成本</div><div class="val hot">1,069 元</div><div class="sub">最低:和平店 738 元</div></div>
+    <div class="cell"><div class="lab">名單數</div><div class="val hot">24 筆</div><div class="sub">最多:和平店 11 筆</div></div>
+    <div class="cell"><div class="lab">點擊率 CTR</div><div class="val">1.22%</div><div class="sub">每次點擊 53.1 元</div></div>
+  </div>
+  <p class="txt" style="margin-top:24px">三店花費接近,名單成本差距大:和平店每筆 738 元,五甲店 979 元,巨蛋店 2,184 元。六支影片裡,「肌力是未來生活的底氣」每筆 899 元最低,「快速減重」901 元、「樂齡」935 元,三支很接近。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>三店名單成本:巨蛋店約是和平店的三倍</h2>
+  <div class="tblwrap">
+  <table id="tbl-store">
+    <thead><tr><th scope="col">店</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">三店合計</th><td>24</td><td>1,069</td><td>1.22%</td><td>53.1</td><td>649</td><td>39,549</td><td>483</td></tr>
+      <tr><th scope="row">和平店</th><td>11</td><td>738</td><td>1.26%</td><td>50.8</td><td>638</td><td>12,730</td><td>160</td></tr>
+      <tr><th scope="row">五甲店</th><td>9</td><td>979</td><td>1.24%</td><td>63.4</td><td>785</td><td>11,220</td><td>139</td></tr>
+      <tr><th scope="row">巨蛋店</th><td>4</td><td>2,184</td><td>1.18%</td><td>47.5</td><td>560</td><td>15,599</td><td>184</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>六支影片的名單成本</h2>
+  <div class="tblwrap">
+  <table id="tbl-form">
+    <thead><tr><th scope="col">影片</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">影片(六支合計)</th><td>24</td><td>1,069</td><td>1.22%</td><td>53.1</td><td>649</td><td>39,549</td><td>483</td></tr>
+      <tr><th scope="row">肌力是未來生活的底氣</th><td>4</td><td>899</td><td>2.16%</td><td>40.9</td><td>883</td><td>4,075</td><td>88</td></tr>
+      <tr><th scope="row">快速減重</th><td>5</td><td>901</td><td>0.92%</td><td>90.1</td><td>831</td><td>5,417</td><td>50</td></tr>
+      <tr><th scope="row">樂齡</th><td>5</td><td>935</td><td>1.37%</td><td>48.7</td><td>665</td><td>7,029</td><td>96</td></tr>
+      <tr><th scope="row">女性</th><td>4</td><td>1,036</td><td>1.51%</td><td>45.0</td><td>681</td><td>6,089</td><td>92</td></tr>
+      <tr><th scope="row">功能性訓練</th><td>3</td><td>1,362</td><td>0.94%</td><td>50.4</td><td>473</td><td>8,633</td><td>81</td></tr>
+      <tr><th scope="row">舒壓調節</th><td>3</td><td>1,554</td><td>0.92%</td><td>61.3</td><td>561</td><td>8,306</td><td>76</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>每支影片在各店的名單成本</h2>
+  <p class="txt">依每筆名單成本由低到高排列,沒有名單的排在最後。每一列只有 0 到 3 筆名單,成本數字會隨下一筆名單大幅變動。「樂齡」這段期間沒有在巨蛋店投放。</p>
+  <div class="tblwrap t8">
+  <table id="tbl-rank">
+    <thead><tr><th scope="col">排名</th><th scope="col">影片 · 店</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td class="name">肌力是未來生活的底氣 · 五甲店</td><td>2</td><td>380</td><td>2.46%</td><td>40.0</td><td>986</td><td>771</td><td>19</td></tr>
+      <tr><th scope="row">2</th><td class="name">功能性訓練 · 和平店</td><td>2</td><td>425</td><td>0.89%</td><td>56.7</td><td>503</td><td>1,690</td><td>15</td></tr>
+      <tr><th scope="row">3</th><td class="name">女性 · 和平店</td><td>2</td><td>471</td><td>1.95%</td><td>39.2</td><td>765</td><td>1,230</td><td>24</td></tr>
+      <tr><th scope="row">4</th><td class="name">功能性訓練 · 五甲店</td><td>1</td><td>518</td><td>1.12%</td><td>51.8</td><td>579</td><td>894</td><td>10</td></tr>
+      <tr><th scope="row">5</th><td class="name">快速減重 · 和平店</td><td>2</td><td>537</td><td>0.78%</td><td>97.5</td><td>757</td><td>1,418</td><td>11</td></tr>
+      <tr><th scope="row">6</th><td class="name">樂齡 · 和平店</td><td>3</td><td>727</td><td>1.36%</td><td>44.5</td><td>604</td><td>3,614</td><td>49</td></tr>
+      <tr><th scope="row">7</th><td class="name">快速減重 · 五甲店</td><td>2</td><td>934</td><td>0.81%</td><td>116.7</td><td>949</td><td>1,968</td><td>16</td></tr>
+      <tr><th scope="row">8</th><td class="name">肌力是未來生活的底氣 · 巨蛋店</td><td>1</td><td>1,158</td><td>2.40%</td><td>33.1</td><td>794</td><td>1,459</td><td>35</td></tr>
+      <tr><th scope="row">9</th><td class="name">樂齡 · 五甲店</td><td>2</td><td>1,246</td><td>1.38%</td><td>53.0</td><td>729</td><td>3,415</td><td>47</td></tr>
+      <tr><th scope="row">10</th><td class="name">舒壓調節 · 和平店</td><td>1</td><td>1,395</td><td>0.92%</td><td>51.7</td><td>476</td><td>2,933</td><td>27</td></tr>
+      <tr><th scope="row">11</th><td class="name">女性 · 五甲店</td><td>1</td><td>1,523</td><td>1.36%</td><td>54.4</td><td>742</td><td>2,052</td><td>28</td></tr>
+      <tr><th scope="row">12</th><td class="name">快速減重 · 巨蛋店</td><td>1</td><td>1,564</td><td>1.13%</td><td>68.0</td><td>770</td><td>2,031</td><td>23</td></tr>
+      <tr><th scope="row">13</th><td class="name">舒壓調節 · 巨蛋店</td><td>1</td><td>1,617</td><td>0.92%</td><td>53.9</td><td>497</td><td>3,253</td><td>30</td></tr>
+      <tr><th scope="row">14</th><td class="name">舒壓調節 · 五甲店</td><td>1</td><td>1,649</td><td>0.90%</td><td>86.8</td><td>778</td><td>2,120</td><td>19</td></tr>
+      <tr><th scope="row">15</th><td class="name">肌力是未來生活的底氣 · 和平店</td><td>1</td><td>1,679</td><td>1.84%</td><td>49.4</td><td>910</td><td>1,845</td><td>34</td></tr>
+      <tr><th scope="row">16</th><td class="name">女性 · 巨蛋店</td><td>1</td><td>1,680</td><td>1.43%</td><td>42.0</td><td>599</td><td>2,807</td><td>40</td></tr>
+      <tr><th scope="row">17</th><td class="name">功能性訓練 · 巨蛋店</td><td>0</td><td>—</td><td>0.93%</td><td>48.5</td><td>449</td><td>6,049</td><td>56</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+  <h2>流量廣告:每次點擊 2.5 元</h2>
+  <p class="txt">導到官網的流量廣告不收名單,只看點擊。這段期間點擊率 3.12%,每次點擊 2.5 元。</p>
+  <div class="tblwrap">
+  <table id="tbl-traffic">
+    <thead><tr><th scope="col">影片</th><th scope="col">CPM</th><th scope="col">CPC</th><th scope="col">CTR</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">影片(六支合計)</th><td>79</td><td>2.5</td><td>3.12%</td><td>46,200</td><td>1,442</td></tr>
+      <tr><th scope="row">女性</th><td>56</td><td>2.3</td><td>2.38%</td><td>20,270</td><td>483</td></tr>
+      <tr><th scope="row">快速減重</th><td>84</td><td>2.4</td><td>3.58%</td><td>2,932</td><td>105</td></tr>
+      <tr><th scope="row">樂齡</th><td>96</td><td>2.4</td><td>4.01%</td><td>9,859</td><td>395</td></tr>
+      <tr><th scope="row">舒壓調節</th><td>91</td><td>2.6</td><td>3.52%</td><td>8,581</td><td>302</td></tr>
+      <tr><th scope="row">肌力是未來生活的底氣</th><td>89</td><td>3.3</td><td>2.68%</td><td>2,797</td><td>75</td></tr>
+      <tr><th scope="row">功能性訓練</th><td>155</td><td>3.3</td><td>4.66%</td><td>1,761</td><td>82</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+  <ul>
+    <li>過去 15 天=2026/12/1–12/15,共 15 個完整的日子。</li>
+    <li>名單數為 Meta 廣告後台計入的表單送出筆數。每筆名單成本=花費÷名單數。</li>
+    <li>點擊數採「連結點擊」:點擊廣告內的連結、前往表單或官網的次數。</li>
+    <li>CTR=點擊數÷曝光量。CPC=花費÷點擊數。CPM=花費÷曝光量×1,000。金額單位為新台幣。</li>
+    <li>12/15 仍有影片在投放,數字會隨投放天數變動。</li>
+  </ul>
+  <div>Orderdan 簡單營銷 ・ 麋鹿健身 表單廣告名單成本:過去 15 天</div>
+</div>
+</footer>
+</div>
+
+<div id="panel-5d" role="tabpanel" aria-labelledby="tab-5d" hidden>
+
+<section class="light hero">
+<div class="wrap">
+  <div class="eyebrow">DEER GYM · META 廣告成效</div>
+  <h1>表單廣告名單成本:12/11–12/15</h1>
+  <p class="lede">資料期間 2026/12/11–12/15,共 5 天。表單廣告投放五支影片,「女性」這 5 天沒有在表單廣告投放。數字為巨蛋店、和平店、五甲店三店合計,資料來源為 Meta 廣告後台。</p>
+</div>
+</section>
+
+<section class="dark">
+<div class="wrap">
+  <h2>11 筆名單,每筆 751 元</h2>
+  <span class="tag">大數字為三店合計</span>
+  <div class="cells">
+    <div class="cell"><div class="lab">每筆名單成本</div><div class="val hot">751 元</div><div class="sub">最低:和平店 492 元</div></div>
+    <div class="cell"><div class="lab">名單數</div><div class="val hot">11 筆</div><div class="sub">最多:和平店 5 筆</div></div>
+    <div class="cell"><div class="lab">點擊率 CTR</div><div class="val">1.18%</div><div class="sub">每次點擊 61.2 元</div></div>
+  </div>
+  <p class="txt" style="margin-top:24px">前 10 天(12/1–12/10)有 13 筆名單,每筆 1,339 元;這 5 天每筆降到 751 元。三店都比過去 15 天低:和平店 492 元,五甲店 710 元,巨蛋店 1,480 元。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>三店名單成本:巨蛋店最高</h2>
+  <p class="txt">巨蛋店這 5 天的花費有 81% 用在「功能性訓練」,沒有帶來名單;另外兩支影片各帶來 1 筆。</p>
+  <div class="tblwrap">
+  <table id="tbl-store-5d">
+    <thead><tr><th scope="col">店</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">三店合計</th><td>11</td><td>751</td><td>1.18%</td><td>61.2</td><td>719</td><td>11,482</td><td>135</td></tr>
+      <tr><th scope="row">和平店</th><td>5</td><td>492</td><td>1.39%</td><td>64.7</td><td>899</td><td>2,735</td><td>38</td></tr>
+      <tr><th scope="row">五甲店</th><td>4</td><td>710</td><td>1.21%</td><td>74.7</td><td>908</td><td>3,128</td><td>38</td></tr>
+      <tr><th scope="row">巨蛋店</th><td>2</td><td>1,480</td><td>1.05%</td><td>50.2</td><td>527</td><td>5,619</td><td>59</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>五支影片的名單成本</h2>
+  <div class="tblwrap">
+  <table id="tbl-form-5d">
+    <thead><tr><th scope="col">影片</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">影片(五支合計)</th><td>11</td><td>751</td><td>1.18%</td><td>61.2</td><td>719</td><td>11,482</td><td>135</td></tr>
+      <tr><th scope="row">肌力是未來生活的底氣</th><td>2</td><td>419</td><td>3.18%</td><td>46.6</td><td>1,481</td><td>566</td><td>18</td></tr>
+      <tr><th scope="row">快速減重</th><td>3</td><td>572</td><td>1.16%</td><td>81.7</td><td>951</td><td>1,805</td><td>21</td></tr>
+      <tr><th scope="row">舒壓調節</th><td>1</td><td>580</td><td>0.75%</td><td>116.0</td><td>866</td><td>670</td><td>5</td></tr>
+      <tr><th scope="row">樂齡</th><td>2</td><td>946</td><td>1.54%</td><td>63.1</td><td>974</td><td>1,942</td><td>30</td></tr>
+      <tr><th scope="row">功能性訓練</th><td>3</td><td>1,077</td><td>0.94%</td><td>53.0</td><td>497</td><td>6,499</td><td>61</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+  <h2>每支影片在各店的名單成本</h2>
+  <p class="txt">依每筆名單成本由低到高排列,沒有名單的排在最後。每一列只有 0 到 2 筆名單,成本數字會隨下一筆名單大幅變動。</p>
+  <div class="tblwrap t8">
+  <table id="tbl-rank-5d">
+    <thead><tr><th scope="col">排名</th><th scope="col">影片 · 店</th><th scope="col">名單數</th><th scope="col">每筆名單成本</th><th scope="col">CTR</th><th scope="col">CPC</th><th scope="col">CPM</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td class="name">快速減重 · 巨蛋店</td><td>1</td><td>181</td><td>4.32%</td><td>22.6</td><td>978</td><td>185</td><td>8</td></tr>
+      <tr><th scope="row">2</th><td class="name">功能性訓練 · 五甲店</td><td>1</td><td>269</td><td>1.28%</td><td>44.8</td><td>572</td><td>470</td><td>6</td></tr>
+      <tr><th scope="row">3</th><td class="name">功能性訓練 · 和平店</td><td>2</td><td>280</td><td>1.36%</td><td>46.7</td><td>633</td><td>884</td><td>12</td></tr>
+      <tr><th scope="row">4</th><td class="name">快速減重 · 和平店</td><td>1</td><td>337</td><td>0.53%</td><td>168.5</td><td>892</td><td>378</td><td>2</td></tr>
+      <tr><th scope="row">5</th><td class="name">肌力是未來生活的底氣 · 巨蛋店</td><td>1</td><td>375</td><td>2.77%</td><td>46.9</td><td>1,298</td><td>289</td><td>8</td></tr>
+      <tr><th scope="row">6</th><td class="name">肌力是未來生活的底氣 · 和平店</td><td>1</td><td>463</td><td>3.61%</td><td>46.3</td><td>1,671</td><td>277</td><td>10</td></tr>
+      <tr><th scope="row">7</th><td class="name">舒壓調節 · 五甲店</td><td>1</td><td>580</td><td>0.75%</td><td>116.0</td><td>866</td><td>670</td><td>5</td></tr>
+      <tr><th scope="row">8</th><td class="name">樂齡 · 五甲店</td><td>1</td><td>792</td><td>2.14%</td><td>49.5</td><td>1,062</td><td>746</td><td>16</td></tr>
+      <tr><th scope="row">9</th><td class="name">樂齡 · 和平店</td><td>1</td><td>1,100</td><td>1.17%</td><td>78.6</td><td>920</td><td>1,196</td><td>14</td></tr>
+      <tr><th scope="row">10</th><td class="name">快速減重 · 五甲店</td><td>1</td><td>1,198</td><td>0.89%</td><td>108.9</td><td>965</td><td>1,242</td><td>11</td></tr>
+      <tr><th scope="row">11</th><td class="name">功能性訓練 · 巨蛋店</td><td>0</td><td>—</td><td>0.84%</td><td>55.9</td><td>467</td><td>5,145</td><td>43</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="legend-note m">手機版列出主要欄位,CPM、曝光量、點擊數請用電腦開啟查看。</p>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap">
+  <h2>流量廣告:每次點擊 2.9 元</h2>
+  <p class="txt">導到官網的流量廣告不收名單,只看點擊。這 5 天點擊率 2.80%,每次點擊 2.9 元。</p>
+  <div class="tblwrap">
+  <table id="tbl-traffic-5d">
+    <thead><tr><th scope="col">影片</th><th scope="col">CPM</th><th scope="col">CPC</th><th scope="col">CTR</th><th scope="col">曝光量</th><th scope="col">點擊數</th></tr></thead>
+    <tbody>
+      <tr class="vid"><th scope="row">影片(四支合計)</th><td>82</td><td>2.9</td><td>2.80%</td><td>9,109</td><td>255</td></tr>
+      <tr><th scope="row">樂齡</th><td>174</td><td>2.7</td><td>6.49%</td><td>524</td><td>34</td></tr>
+      <tr><th scope="row">女性</th><td>58</td><td>2.7</td><td>2.15%</td><td>6,509</td><td>140</td></tr>
+      <tr><th scope="row">肌力是未來生活的底氣</th><td>99</td><td>3.3</td><td>3.02%</td><td>1,291</td><td>39</td></tr>
+      <tr><th scope="row">功能性訓練</th><td>190</td><td>3.5</td><td>5.35%</td><td>785</td><td>42</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+  <ul>
+    <li>本頁期間為 2026/12/11–12/15,共 5 個完整的日子。</li>
+    <li>名單數為 Meta 廣告後台計入的表單送出筆數。每筆名單成本=花費÷名單數。</li>
+    <li>點擊數採「連結點擊」:點擊廣告內的連結、前往表單或官網的次數。</li>
+    <li>CTR=點擊數÷曝光量。CPC=花費÷點擊數。CPM=花費÷曝光量×1,000。金額單位為新台幣。</li>
+    <li>12/15 仍有影片在投放,數字會隨投放天數變動。</li>
+  </ul>
+  <div>Orderdan 簡單營銷 ・ 麋鹿健身 表單廣告名單成本:12/11–12/15</div>
+</div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var tabs={d15:document.getElementById('tab-15d'),d5:document.getElementById('tab-5d')};
+  var panels={d15:document.getElementById('panel-15d'),d5:document.getElementById('panel-5d')};
+  var hashes={d15:'',d5:'#1211'};
+  function show(k,upd){
+    for(var key in tabs){
+      var on=key===k;
+      tabs[key].setAttribute('aria-selected',on?'true':'false');
+      panels[key].hidden=!on;
+    }
+    if(upd){history.replaceState(null,'',location.pathname+location.search+hashes[k]);}
+  }
+  tabs.d15.addEventListener('click',function(){show('d15',true)});
+  tabs.d5.addEventListener('click',function(){show('d5',true)});
+  window.addEventListener('hashchange',function(){show(location.hash==='#1211'?'d5':'d15',false)});
+  show(location.hash==='#1211'?'d5':'d15',false);
+})();
+</script>
+</body>
+</html>
